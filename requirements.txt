@@ -1,0 +1,13 @@
+fastapi>=0.103.0
+uvicorn[standard]>=0.23.0
+requests>=2.28.0
+transformers
+sentence-transformers
+faiss-cpu
+torch
+pysqlite3-binary
+chromadb
+langchain
+langchain-community
+langchain-ollama
+qdrant-client

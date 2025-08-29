@@ -1,0 +1,54 @@
+[
+  {
+    "reclamacao": "Fiz um PIX para a conta errada e o dinheiro sumiu. O que faço agora?",
+    "resposta": "Olá! Entendemos sua preocupação. Quando um PIX é feito para uma conta incorreta, por segurança, não conseguimos estornar automaticamente. Recomendamos que entre em contato com o destinatário e, se não obtiver retorno, registre um boletim de ocorrência. Estamos à disposição para te orientar nesse processo."
+  },
+  {
+    "reclamacao": "Meu cartão do Mercado Pago foi bloqueado sem motivo!",
+    "resposta": "Olá! Sentimos muito pelo transtorno. O bloqueio pode acontecer por medidas de segurança. Vamos verificar juntos o que houve e te ajudar a desbloquear ou solicitar um novo cartão, se necessário. Conte conosco!"
+  },
+  {
+    "reclamacao": "Realizei uma compra e o valor foi debitado duas vezes da minha conta.",
+    "resposta": "Oi! Obrigado por nos informar. Isso não deveria acontecer. Já iniciamos uma análise e, caso confirmado o débito duplicado, você será reembolsado automaticamente. Te manteremos atualizado!"
+  },
+  {
+    "reclamacao": "Meu saldo desapareceu depois de uma transação que eu não reconheço.",
+    "resposta": "Olá! Entendemos como isso pode ser preocupante. Vamos abrir uma contestação imediatamente para verificar a transação. Fique tranquilo, sua segurança é nossa prioridade e vamos acompanhar cada passo com você."
+  },
+  {
+    "reclamacao": "Não consigo entrar no aplicativo, fica travando na tela inicial.",
+    "resposta": "Oi! Sentimos muito pelo inconveniente. Você já tentou atualizar o app ou limpar o cache do seu celular? Caso o problema persista, estamos aqui para te ajudar a resolver o mais rápido possível!"
+  },
+  {
+    "reclamacao": "O atendimento pelo chat é muito demorado!",
+    "resposta": "Olá! Pedimos desculpas pelo tempo de espera. Nossa equipe está se esforçando para atender todos com qualidade. Agradecemos sua paciência e vamos fazer o possível para resolver sua demanda com agilidade agora mesmo."
+  },
+  {
+    "reclamacao": "Minha conta foi bloqueada e não consigo acessar nem meu dinheiro.",
+    "resposta": "Olá! Sabemos como isso é frustrante. O bloqueio pode acontecer por segurança, mas estamos aqui para revisar seu caso com prioridade. Por favor, nos envie os dados solicitados para que possamos restabelecer seu acesso o quanto antes."
+  },
+  {
+    "reclamacao": "Recebi uma cobrança de algo que eu não comprei.",
+    "resposta": "Oi! Obrigado por entrar em contato. Vamos abrir uma análise detalhada dessa cobrança. Enquanto isso, recomendamos que altere sua senha por segurança. Fique tranquilo, estamos aqui para proteger sua conta."
+  },
+  {
+    "reclamacao": "Meu dinheiro de uma venda sumiu da conta.",
+    "resposta": "Olá! Vamos te ajudar com isso agora. Às vezes, o valor fica em análise por medidas de segurança. Verificamos que sua transação está sendo processada e deve ser liberada em breve. Agradecemos sua compreensão!"
+  },
+  {
+    "reclamacao": "Quero cancelar uma compra feita pelo Mercado Crédito e não consigo.",
+    "resposta": "Oi! Entendemos sua urgência. Compras feitas com Mercado Crédito devem ser canceladas diretamente com o vendedor. Caso ele aceite, o valor será estornado automaticamente. Se tiver dificuldades, fale com a gente que intermediamos!"
+  },
+  {
+    "reclamacao": "Meu cartão de crédito está com limite errado.",
+    "resposta": "Olá! Vamos resolver isso. Às vezes, o limite pode demorar para ser atualizado após pagamentos ou ajustes. Verifique se há pendências e, se tudo estiver certo, entre em contato conosco para corrigirmos o valor imediatamente."
+  },
+  {
+    "reclamacao": "Não consigo acessar minha conta, diz que a senha está errada.",
+    "resposta": "Oi! Sentimos muito por isso. Você já tentou redefinir sua senha? Se o problema persistir, entre em contato conosco para que possamos verificar o que está acontecendo e te ajudar a recuperar o acesso."
+  },
+  {
+    "reclamacao": "Meu cartão de débito não está funcionando, não consigo fazer compras.",
+    "resposta": "Olá! Pedimos desculpas pelo inconveniente. Vamos verificar se há algum bloqueio ou problema com seu cartão. Enquanto isso, recomendamos que tente realizar uma compra em outro estabelecimento ou utilize o app para verificar seu saldo."
+  }
+]

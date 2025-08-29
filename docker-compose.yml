@@ -1,0 +1,29 @@
+services:
+  fastapi:
+    build: .
+    container_name: llama3_app
+    ports:
+      - "8001:8000"
+    environment:
+      - OLLAMA_HOST=http://ollama:11434
+    depends_on:
+      - ollama
+    networks:
+      - llama-net
+
+  ollama:
+    image: ollama/ollama
+    container_name: ollama
+    ports:
+      - "11434:11434"
+    volumes:
+      - ollama_models:/root/.ollama
+    networks:
+      - llama-net
+    command: serve
+
+volumes:
+  ollama_models:
+
+networks:
+  llama-net:
